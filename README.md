@@ -2,9 +2,13 @@
 
 ## 📌 Project Overview
 
-EV Vehicle Demand Prediction is a Machine Learning project that forecasts future Electric Vehicle (EV) adoption using historical EV registration data. The project performs data preprocessing, feature engineering, time-series forecasting, and model optimization using Random Forest Regression.
+EV Vehicle Demand Prediction is a data-driven Machine Learning project that forecasts future Electric Vehicle (EV) adoption using historical EV registration data.
 
-To make predictions accessible in real time, the trained model is deployed through a FastAPI REST API and hosted on Render with interactive Swagger documentation.
+The project integrates Python-based data processing, ETL operations, MySQL database management, exploratory data analysis, feature engineering, and time-series forecasting using Random Forest Regression.
+
+SQL queries are used for data exploration, aggregation, date-based analysis, yearly EV growth calculations, and county-level EV adoption analysis.
+
+The trained model is deployed through a FastAPI REST API and hosted on Render with interactive Swagger documentation.
 
 ---
 
@@ -46,17 +50,39 @@ The dataset contains historical EV registration information including:
 
 ## ⚙️ Technologies Used
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Scikit-learn
-* FastAPI
-* Uvicorn
-* Joblib
-* Jupyter Notebook
-* Render
+* **Programming:** Python, SQL
+* **Database:** MySQL
+* **Data Processing:** Pandas, NumPy
+* **Data Engineering:** ETL, SQLAlchemy, PyMySQL
+* **Machine Learning:** Scikit-learn, Random Forest Regression
+* **Visualization:** Matplotlib
+* **API Development:** FastAPI, Uvicorn
+* **Tools & Platforms:** Git, GitHub, Jupyter Notebook, Render
 
+---
+## 🗄️ SQL & Database Analysis
+
+Integrated MySQL database management and SQL-based analytical queries into the EV forecasting project.
+
+### Database Operations
+* Created the `ev_demand_db` database and structured tables.
+* Imported EV registration records into MySQL.
+* Used SQL queries to inspect table structures and verify imported records.
+
+### SQL Analysis
+* Performed data exploration using SELECT, COUNT, MIN and MAX.
+* Applied aggregate functions such as SUM and GROUP BY.
+* Performed date conversion and date-based EV analysis using STR_TO_DATE().
+* Used Common Table Expressions (CTEs) for structured analytical queries.
+* Implemented window functions using LAG() to calculate year-over-year EV growth.
+* Analyzed county-level EV adoption percentages.
+
+### Python-MySQL Integration
+* Established Python-to-MySQL connectivity using SQLAlchemy and PyMySQL.
+* Implemented CSV data ingestion and column mapping using Pandas.
+* Applied numeric data conversion and duplicate-import validation before loading records into MySQL.
+
+**SQL Scripts:** [View SQL Analysis](./sql/)
 ---
 
 ## 🧠 Machine Learning Pipeline
@@ -182,12 +208,20 @@ POST /predict
 ```text
 EV-Vehicle-Demand-Prediction/
 │
-├── EV Forecasting.ipynb
+├── sql/
+│   ├── 01_database_setup.sql
+│   ├── 02_data_preview.sql
+│   ├── 03_ev_data_analysis.sql
+│   ├── 04_yearly_growth_analysis.sql
+│   └── README.md
+│
+├── EV_Adoption_Forecasting.ipynb
+├── import_ev_data.py
 ├── app.py
 ├── forecasting_ev_model.pkl
 ├── requirements.txt
-├── README.md
-└── preprocessed_ev_data.csv
+├── preprocessed_ev_data.csv
+└── README.md
 ```
 
 ---
