@@ -1,4 +1,4 @@
-# 🚗 EV Vehicle Demand Prediction using Machine Learning & FastAPI
+# 🚗 EV Vehicle Demand Prediction | Python, SQL, MySQL & Machine Learning
 
 ## 📌 Project Overview
 
@@ -14,6 +14,11 @@ The trained model is deployed through a FastAPI REST API and hosted on Render wi
 
 ## 🚀 Features
 
+* Python-based data ingestion and ETL operations
+* MySQL database integration and management
+* SQL-based data exploration and aggregation
+* Date-based and county-level EV analysis
+* Year-over-year EV growth analysis using SQL
 * Data cleaning and preprocessing
 * Exploratory Data Analysis (EDA)
 * Outlier detection and treatment using IQR
@@ -142,6 +147,9 @@ The model is evaluated using:
 * Developed a FastAPI REST API for real-time predictions.
 * Successfully deployed the model on Render.
 * Enabled API testing through interactive Swagger documentation.
+* Integrated Python with MySQL using SQLAlchemy and PyMySQL.
+* Performed SQL-based EV analysis using aggregations, CTEs and window functions.
+* Calculated year-over-year EV growth and county-level EV adoption metrics.
 
 ---
 
@@ -282,4 +290,4 @@ http://127.0.0.1:8000/docs
 
 B.Tech Computer Science & Engineering, PSIT Kanpur
 
-Machine Learning | Data Science | Python | FastAPI | Scikit-learn
+Python | SQL | MySQL | ETL | Data Engineering | Machine Learning
